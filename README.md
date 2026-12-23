@@ -8,7 +8,7 @@
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-> 🚧 **Status: in active development.** See the [Roadmap](#️-roadmap) for what's done and what's next.
+> 🚧 **Status: design stage.** The features below are the plan, and the code isn't published yet. See the [Roadmap](#️-roadmap) for what's done and what's next.
 
 <!-- Demo GIF: record one once the app runs, save it as docs/demo.gif, then remove this comment's arrows:
 ![Demo](docs/demo.gif)
@@ -149,7 +149,7 @@ AgenticRAG-Assistant/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/AgenticRAG-Assistant.git
+git clone https://github.com/The-Kind-Sage/AgenticRAG-Assistant.git
 cd AgenticRAG-Assistant
 ```
 
@@ -342,6 +342,8 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 ## 👤 Author
 
-**Your Name**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
+**Rohit Chand**, AI researcher and computer science student in Kathmandu, Nepal
+- Portfolio: [rohitchand.me](https://rohitchand.me)
+- GitHub: [@The-Kind-Sage](https://github.com/The-Kind-Sage)
+- LinkedIn: [royal-rohit-chand](https://www.linkedin.com/in/royal-rohit-chand/)
+- Design notes: [What is agentic RAG?](https://rohitchand.me/writing/what-is-agentic-rag/)
